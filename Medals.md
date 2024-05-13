@@ -1,4 +1,4 @@
 # Unlocking Using GDScript
 
-# Using `NewgroundsMedalUnlocker`
+# NewgroundsMedalUnlocker
 

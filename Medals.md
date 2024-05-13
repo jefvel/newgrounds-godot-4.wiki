@@ -13,5 +13,9 @@ Simply add the node, and select which medal it should track. You can then check 
 ```gdscript
 func _ready():
   if $NewgroundsMedalUnlocker.unlocked:
-    print("Medal is unlocked")
+    print("Medal is already unlocked")
+  $NewgroundsMedalUnlocker.on_unlocked.connect(_on_unlock)
+
+func _on_unlock(m: MedalResource):
+  print("Medal %s was just unlocked!" % m.name)
 ```

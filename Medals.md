@@ -5,6 +5,17 @@ await NG.medal_unlock(NewgroundsIds.MedalId.medal_name);
 # Medal is unlocked now
 ```
 
+# Listen to medal unlocks
+If you want to detect whenever a medal is unlocked, you can listen to the signal `NG.on_medal_unlocked`:
+
+```gdscript
+NG.on_medal_unlocked.connect(_medal_unlock)
+
+func _medal_unlock(medal_id:int):
+  var medal = NG.get_medal_resource(medal_id)
+  print("Unlocked medal %s with ID %s" % [medal.name, medal_id])
+```
+
 # NewgroundsMedalUnlocker
 
 The `NewgroundsMedalUnlocker` node is used for easily keeping track if a player has unlocked a certain medal.

@@ -1,3 +1,10 @@
+## [1.0.3] - 2024-05-17
+
+### Added
+
+- Added an example sign in screen, `addons/newgrounds/examples/example_login_screen.tscn`.
+- Added the signals `on_signin_started`, `on_signin_cancelled` to `NewgroundsSessionWatcher` 
+
 ## [1.0.2] - 2024-05-14
 
 ### Added

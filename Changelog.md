@@ -1,3 +1,9 @@
+## [1.0.4] - 2024-05-18
+
+### Fixed
+
+- Fixed `NG.scoreboard_get_scores`, which wouldn't load scores.
+
 ## [1.0.3] - 2024-05-17
 
 ### Added

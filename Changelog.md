@@ -3,6 +3,8 @@
 ### Fixed
 
 - Fixed `NG.scoreboard_get_scores`, which wouldn't load scores.
+- Saved failed scoreboard scores weren't working, they're fixed now.
+- Cleaned up the structure of the project
 
 ## [1.0.3] - 2024-05-17
 

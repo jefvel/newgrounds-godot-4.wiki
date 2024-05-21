@@ -1,3 +1,10 @@
+## [1.0.5] - 2024-05-21
+
+### Fixed
+
+- Offline data only stores the highest and lowest score of the user, and submits them when signing in/going online.
+- Refreshing the session skips doing a request if there's no session id.
+
 ## [1.0.4] - 2024-05-18
 
 ### Fixed

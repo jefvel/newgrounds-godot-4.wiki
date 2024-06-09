@@ -1,3 +1,13 @@
+## [1.0.6] - 2024-06-09
+
+### Fixed
+
+- The API heartbeat call to keep the session active wasn't called. It's now fixed.
+- Made the session not start unless the user has signed in before or a session is included in the page URL on Newgrounds.
+
+- Login page example improvements. Added animations to the different states.
+
+
 ## [1.0.5] - 2024-05-21
 
 ### Fixed

@@ -18,5 +18,5 @@ Here's a snippet that loads the top 10 players in a scoreboard, and then prints 
 var limit = 10;
 var scores = await NG.scoreboard_get_scores(scoreboard_id, limit)
 for score in scores:
-  print("user %s has the score %s" % [score.name, score.formatted_value])
+  print("user %s has the score %s" % [score.user.name, score.formatted_value])
 ```

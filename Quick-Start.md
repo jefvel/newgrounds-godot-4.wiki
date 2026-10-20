@@ -1,12 +1,10 @@
 # Configure
-Open the project settings and scroll down to the Newgrounds.io section. Then add your App ID and AES-128 key
+Open the project settings and select the Newgrounds tab. Fill in your app ID and secret. (These have to be entered by every user who works on the project, since they're stored in an .env file)
 
-<img width="512" alt="Godot Project Settings" src="https://github.com/jefvel/newgrounds-godot-4/assets/494817/585a3f97-d9d2-48db-9fcb-bf53c0f45419" >
+<img width="800"  alt="image" src="https://github.com/user-attachments/assets/634648b6-5dc4-48ae-8f95-44a708ebd9d1" />
 
 -----
-Now you can import the IDs of your medals and scoreboards through the menu bar:
-
-<img width="512" alt="Import Newgrounds medals and scoreboards menu item" src="https://github.com/jefvel/newgrounds-godot-4/assets/494817/55ecda05-df4c-4d3d-b4ba-cf5500f8794d">
+Now you can import the IDs of your medals by clicking the import button on the same page. Reload project to ensure things get loaded correctly.
 
 
 # Unlock Medal
@@ -21,7 +19,7 @@ await NG.medal_unlock(NewgroundsIds.MedalId.medal_name);
 # Submit score
 await NG.scoreboard_submit(NewgroundsIds.ScoreboardId.scoreboard_name, 1000);
 # Submit time
-await NG.scoreboard_submit_time(NewgroundsIds.ScoreboardId.scoreboard_name, 60.4);
+await NG.scoreboard_submit_time(NewgroundsIds.ScoreboardId.scoreboard_name, 10000); # 10 seconds
 ```
 
 

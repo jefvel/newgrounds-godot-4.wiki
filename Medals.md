@@ -30,3 +30,11 @@ func _ready():
 func _on_unlock(m: MedalResource):
   print("Medal %s was just unlocked!" % m.name)
 ```
+
+# Checking if medal is unlocked using code
+
+To see if an medal is unlocked, you can use `NG.medal_is_unlocked(medal_id)`:
+
+```gdscript
+var is_unlocked = NG.medal_is_unlocked(medal_id);
+```
